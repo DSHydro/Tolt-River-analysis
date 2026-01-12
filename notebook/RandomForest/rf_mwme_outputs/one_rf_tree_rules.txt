@@ -1,0 +1,61 @@
+|--- Precip(cm)_roll7 <= 246.00
+|   |--- Precip(cm) <= 25.02
+|   |   |--- SWE(cm)_roll3 <= 0.64
+|   |   |   |--- SWE(mm) <= 12.70
+|   |   |   |   |--- mean_discharge(mm^3/m)_roll7 <= 669935040.00
+|   |   |   |   |   |--- class: 0.0
+|   |   |   |   |--- mean_discharge(mm^3/m)_roll7 >  669935040.00
+|   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- SWE(mm) >  12.70
+|   |   |   |   |--- class: 1.0
+|   |   |--- SWE(cm)_roll3 >  0.64
+|   |   |   |--- mean_temp <= 2.45
+|   |   |   |   |--- class: 1.0
+|   |   |   |--- mean_temp >  2.45
+|   |   |   |   |--- class: 1.0
+|   |--- Precip(cm) >  25.02
+|   |   |--- mean_temp <= 0.75
+|   |   |   |--- Precip(cm)_lag1 <= 130.05
+|   |   |   |   |--- Precip(cm) <= 70.10
+|   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- Precip(cm) >  70.10
+|   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |--- Precip(cm)_lag1 >  130.05
+|   |   |   |   |--- mean_discharge(ft^3/m)_lag2 <= 42.95
+|   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |--- mean_discharge(ft^3/m)_lag2 >  42.95
+|   |   |   |   |   |--- truncated branch of depth 9
+|   |   |--- mean_temp >  0.75
+|   |   |   |--- SWE(mm)_roll7 <= 1.63
+|   |   |   |   |--- doy_cos <= 0.35
+|   |   |   |   |   |--- class: 0.0
+|   |   |   |   |--- doy_cos >  0.35
+|   |   |   |   |   |--- truncated branch of depth 17
+|   |   |   |--- SWE(mm)_roll7 >  1.63
+|   |   |   |   |--- mean_discharge(ft^3/m) <= 120.50
+|   |   |   |   |   |--- truncated branch of depth 18
+|   |   |   |   |--- mean_discharge(ft^3/m) >  120.50
+|   |   |   |   |   |--- truncated branch of depth 12
+|--- Precip(cm)_roll7 >  246.00
+|   |--- mean_temp <= 8.05
+|   |   |--- SWE(mm)_lag2 <= 339.09
+|   |   |   |--- class: 0.0
+|   |   |--- SWE(mm)_lag2 >  339.09
+|   |   |   |--- Precip(cm)_roll7 <= 280.11
+|   |   |   |   |--- mean_temp <= 4.15
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- mean_temp >  4.15
+|   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- Precip(cm)_roll7 >  280.11
+|   |   |   |   |--- Precip(cm)_roll3 <= 356.07
+|   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |--- Precip(cm)_roll3 >  356.07
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |--- mean_temp >  8.05
+|   |   |--- mean_temp_roll7 <= 2.65
+|   |   |   |--- cumulative_Precip(mm)_roll3 <= 2895.60
+|   |   |   |   |--- class: 1.0
+|   |   |   |--- cumulative_Precip(mm)_roll3 >  2895.60
+|   |   |   |   |--- class: 0.0
+|   |   |--- mean_temp_roll7 >  2.65
+|   |   |   |--- class: 0.0

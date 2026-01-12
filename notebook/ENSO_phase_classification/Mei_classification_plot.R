@@ -46,7 +46,7 @@ mei_djf <- mei %>%
    pivot_longer(cols = Jan:Dec, names_to = "Month", values_to = "MEI") %>%
    filter(Month %in% c("Dec", "Jan", "Feb")) %>%
    mutate(
-      DJF_Year = if_else(Month == "Dec", Year + 1L, Year)  # Dec 归到下一年的 DJF
+      DJF_Year = if_else(Month == "Dec", Year + 1L, Year) 
    ) %>%
    group_by(DJF_Year) %>%
    summarise(MEI_DJF_mean = mean(MEI, na.rm = TRUE), .groups = "drop") %>%
@@ -98,7 +98,7 @@ enso_plot <- ggplot(avg_swe_period_mei, aes(x = WaterMonth, y = SWE, color = ENS
    theme_minimal(base_size = 14) +
    theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
    labs(
-      title = "Average SWE by Water Month and MEI Class (1979–2025, 30-Year Periods )",
+      title = "Average SWE by Water Month and MEI Class (1970–2025, 30-Year Periods )",
       x = "Month (Water Year)",
       y = "Snow Water Equivalent (cm)",
       color = "ENSO Class",
@@ -106,7 +106,7 @@ enso_plot <- ggplot(avg_swe_period_mei, aes(x = WaterMonth, y = SWE, color = ENS
    )
 
 ggsave(
-   filename = file.path(output_path, "SWE_by_ENSO_Class_Periods_1979_2025.png"),
+   filename = file.path(output_path, "SWE_by_ENSO_Class_Periods_1970_2025.png"),
    plot = enso_plot,
    width = 10,
    height = 8,

@@ -1,0 +1,3 @@
+Input arguments to plotyear.py: 
+
+Namespace(op='/Users/IsaWen/Desktop/Hydro/Task15/water_years_2/12147600_09.01.1977-12.01.1978_discharge.png', infile_stream='/Users/IsaWen/Desktop/Hydro/Task15/all_data_12147600.csv', infile_snotel=None, p1dm='y', p15dm='y', p30dm='y', bounds=['09.01.1977', '12.01.1978'], c1='mean_discharge', u1='[ft^3/m]', c2=None, u2=None, nl=None, mm=None)

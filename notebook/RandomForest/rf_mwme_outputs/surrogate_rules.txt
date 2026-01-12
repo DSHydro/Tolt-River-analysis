@@ -1,0 +1,43 @@
+|--- doy_cos <= 0.40
+|   |--- doy_sin <= 0.92
+|   |   |--- doy_cos <= 0.17
+|   |   |   |--- doy_cos <= 0.12
+|   |   |   |   |--- class: 0
+|   |   |   |--- doy_cos >  0.12
+|   |   |   |   |--- class: 0
+|   |   |--- doy_cos >  0.17
+|   |   |   |--- SWE(mm)_roll7 <= 1.63
+|   |   |   |   |--- class: 0
+|   |   |   |--- SWE(mm)_roll7 >  1.63
+|   |   |   |   |--- class: 1
+|   |--- doy_sin >  0.92
+|   |   |--- Precip(cm)_lag1 <= 248.03
+|   |   |   |--- mean_temp <= 1.75
+|   |   |   |   |--- class: 0
+|   |   |   |--- mean_temp >  1.75
+|   |   |   |   |--- class: 0
+|   |   |--- Precip(cm)_lag1 >  248.03
+|   |   |   |--- doy_cos <= 0.00
+|   |   |   |   |--- class: 0
+|   |   |   |--- doy_cos >  0.00
+|   |   |   |   |--- class: 0
+|--- doy_cos >  0.40
+|   |--- mean_temp <= 2.09
+|   |   |--- mean_discharge(mm^3/m) <= 4983756800.00
+|   |   |   |--- SWE(cm) <= 14.61
+|   |   |   |   |--- class: 0
+|   |   |   |--- SWE(cm) >  14.61
+|   |   |   |   |--- class: 0
+|   |   |--- mean_discharge(mm^3/m) >  4983756800.00
+|   |   |   |--- class: 1
+|   |--- mean_temp >  2.09
+|   |   |--- SWE(cm)_roll7 <= 0.05
+|   |   |   |--- cumulative_Precip(mm)_lag2 <= 848.36
+|   |   |   |   |--- class: 0
+|   |   |   |--- cumulative_Precip(mm)_lag2 >  848.36
+|   |   |   |   |--- class: 1
+|   |   |--- SWE(cm)_roll7 >  0.05
+|   |   |   |--- mean_discharge(ft^3/m) <= 55.65
+|   |   |   |   |--- class: 0
+|   |   |   |--- mean_discharge(ft^3/m) >  55.65
+|   |   |   |   |--- class: 1

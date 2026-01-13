@@ -54,38 +54,40 @@ All datasets under different scenario have a lomg time range. The exact starts a
 
 ### Climate Variables (Forcing Factors)
 
-Each pixel-level forcing file contains a comprehensive set of hourly variables relevant to snowpack and hydrologic processes. Key variables include:
+
+Each pixel-level forcing file includes key atmospheric variables that drive snowpack and hydrologic processes. The climate forcing factors used in the data pipeline include:
 
 - **Precipitation (`Precip`)**  
   Total daily precipitation  
-  *Analysis unit*: millimeters (mm)
-
-- **Snowfall (`Snow`)**  
-  Snowfall component of daily precipitation  
   *Analysis unit*: millimeters (mm)
 
 - **Mean air temperature (`Tair`)**  
   Near-surface daily mean air temperature  
   *Analysis unit*: degrees Celsius (°C)
 
+- **Solar radiation (`Srad`)**  
+  Incoming shortwave radiation  
+  *Analysis unit*: watts per square meter (W/m²)
+
+- **Relative humidity (`RH`)**  
+  Near-surface atmospheric moisture content  
+  *Analysis unit*: percent (%)
+
+- **Wind speed (`Wind`)**  
+  Near-surface wind speed  
+  *Analysis unit*: meters per second (m/s)
+
+### Snowpack State and Derived Variables
+
+In addition to atmospheric forcing factors, the dataset includes modeled snowpack state variables and derived indicators used for analysis:
+
 - **Snow Water Equivalent (`Swq`)**  
   Modeled snow water storage  
   *Analysis unit*: millimeters (mm)
 
-<!-- - **Snowmelt (`Melt`)**  
-  Daily melt flux from the snowpack  
-  *Analysis unit*: millimeters (mm) -->
-
 - **Snow presence indicators**  
-  Binary or fractional variables describing snow cover state (e.g., `HasSnow`, `SnowCover`, `LastSnow`)
+  Binary or fractional variables describing snow cover state (e.g., `HasSnow`, `SnowCover`, `LastS
 
-<!-- - **Energy balance components**  
-  Snow and surface energy terms (e.g., net radiation, snow surface energy)
-
-- **Land-surface and soil fluxes**  
-  Evapotranspiration, soil evaporation, and soil moisture states across multiple layers -->
-
-- **etc**
 
 ---
 
